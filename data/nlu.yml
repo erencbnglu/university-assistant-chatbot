@@ -1,0 +1,434 @@
+version: "3.1"
+
+nlu:
+
+- intent: erasmus_bilgi
+  examples: |
+    - erasmus başvurusu nasıl yapılır
+    - erasmus hakkında bilgi verir misin
+    - erasmus başvuru süreci nedir
+    - yurtdışı değişim programı nedir
+    - erasmusa nasıl başvurabilirim
+
+- intent: okul_iletisim
+  examples: |
+    - Okulun iletişim bilgileri nedir?
+    - iletişim bilgileri
+    - okulun iletişim bilgileri nedir
+    - öğrenci işleti iletişim
+    - öğrenci işleri
+    - Beykoz Üniversitesi telefon numarası nedir?
+    - Üniversiteye nasıl ulaşabilirim?
+    - İletişim adresiniz var mı?
+    - Beykoz Üniversitesi'ne mail atmak istiyorum
+
+- intent: selamlama
+  examples: |
+    - selam
+    - merhaba
+    - hey
+    - günaydın
+
+- intent: kabul
+  examples: |
+    - evet
+    - olur
+    - aynen
+    - tabii
+    - olur mu olur
+    - kesinlikle
+    - yardım almak istiyorum
+    - bilgi almak istiyorum
+    - bir sorum olacak
+    - evet lütfen
+
+- intent: hal_sorma
+  examples: |
+    - naber
+    - naber nasılsın
+    - ne var ne yok
+    - nası gıdıyor
+    - nasılsın
+    - iyi misin
+    - nasıl gidiyor
+    - ne var ne yok
+    - keyfin nasıl
+
+- intent: ne_yapiyorsun
+  examples: |
+    - ne yapıyorsun
+    - napıyosun
+    - ne işle uğraşıyorsun
+    - neyle meşgulsün
+    - şu an ne yapıyorsun
+
+- intent: iyiyim_cevap
+  examples: |
+    - iyiyim
+    - çok iyiyim teşekkürler
+    - harikayım
+    - fena değil
+    - idare eder
+
+- intent: teşekkür
+  examples: |
+    - teşekkür ederim
+    - sağ ol
+    - çok teşekkürler
+    - minnettarım
+    - eyvallah
+    - teşekkürler
+    - teşekkür
+    - çok teşekkür ederim
+    - teşekkür ederim bot
+    - gerçekten teşekkür ederim
+    - sana minnettarım
+    - yardımların için teşekkür ederim
+    - ilgine teşekkürler
+    - çok sağ ol
+    - çok teşekkür
+    - çok teşekkür ediyorum
+    - bot teşekkür ederim
+    - teşekkürler dostum
+    - şükranlarımı sunarım
+    - çok teşekkür borçluyum
+
+    
+- intent: veda
+  examples: |
+    - görüşürüz
+    - hoşça kal
+    - bay bay
+    - kendine iyi bak
+    - gorusuruz
+    - bay bay
+    - hoşçakal
+    - sonra konuşuruz
+    - kendine iyi bak
+    - kolay gelsin
+    - kolaygelsin
+    - allaha emanet
+    - kendine dikkat et
+    
+- intent: yerleskeler
+  examples: |
+    - Beykoz Üniversitesi'nin yerleşkeleri nelerdir?
+    - hangi kampüsler var?
+    - üniversitenin kampüsleri nerede?
+    - yerleşkeler hakkında bilgi verir misin?
+    - üniversitede hangi yerleşkeler bulunuyor?
+
+- intent: etkinlik_tarihi_sor
+  examples: |
+    - güz dönemi ders kayıtları ne zaman
+    - güz ders kayıtları hangi tarihler arasında
+    - güzde ders kaydı ne zaman yapılır
+    - güz dönemi dersler ne zaman başlıyor
+    - güz ders başlangıcı tarihi nedir
+    - güz donemi ders baslangıcı ne zaman
+    - güzde dersler hangi gün başlıyor
+    - güz dönemi kayıt dondurma tarihi nedir
+    - kayıt dondurma işlemi güz döneminde ne zamana kadar yapılır
+    - güzde kayıt dondurma son tarihi nedir
+    - güz dönemi ara sınavlar ne zaman
+    - güz arasınavları hangi tarihlerde
+    - güz dönemi vize haftası ne zaman
+    - güz dönemi final sınavları ne zaman
+    - güz yarıyıl sonu sınav tarihleri nedir
+    - güz dönemi final haftası ne zaman
+    - bahar dönemi ders kayıtları ne zaman
+    - baharda ders kaydı hangi günler
+    - bahar ders kayıt tarihleri nedir
+    - bahar dersleri ne zaman başlıyor
+    - bahar derslerin başlangıç tarihi ne
+    - bahar döneminde ilk ders günü ne zaman
+    - bahar kayıt dondurma işlemi ne zaman
+    - bahar dönemi kayıt dondurma tarihi nedir
+    - baharda kayıt dondurma ne zaman yapılır
+    - bahar ara sınavlar hangi gün
+    - baharda vize haftası ne zaman
+    - bahar arasınavları ne zaman
+    - bahar final sınavları hangi tarihlerde
+    - baharda yarıyıl sonu sınavları ne zaman yapılacak
+    - bahar final haftası ne zaman
+
+- intent: hoca_ile_iletisim
+  examples: |
+    - hocama nasıl mail atabilirim
+    - öğretim görevlisine nasıl ulaşırım
+    - hocalarla iletişime nasıl geçerim
+    - ois üzerinden mail nasıl atılır
+    - mesaj kutusundan mail nasıl yazılır
+    - ois sisteminden mail atma
+    - nasıl mail atılır
+    - gelen mailleri nerden gorurum
+
+
+- intent: danisman_hoca
+  examples: |
+    - Danışman hocam kim?
+    - Danışman hocama nasıl ulaşırım?
+    - Danışman hocamın saatleri nedir?
+    - Danışmanlık saatleri ne zaman?
+    - Danışman hoca bilgileri nerede?
+
+
+- intent: ders_kaydi_nasil_yapilir
+  examples: |
+    - Hangi dersleri alabilirim?
+    - Slotlara nereden ulaşabilirim?
+    - Ders seçimi nasıl yapılıyor?
+    - Slot bilgilerine nasıl bakabilirim?
+    - Alabileceğim dersler nasıl görüntülenir?
+    - Slotlar ne işe yarar?
+    - hangi dönem hangi dersleri alacağım
+    - bu dönem hangi dersleri alacağım nerden bakabilirim
+    - ders kaydını nasıl yapabilirim
+    - ders kaydı nasıl yapılır
+    - ders kaydı yapmak istiyorum
+    - ders kaydı nereden yapılır
+    - ders kaydı
+
+
+- intent: online_ders_giris
+  examples: |
+    - online derslere nasıl girerim
+    - zoom linkleri nerede
+    - hocalar zoom linkini nerede paylaşıyor
+    - moodle'a nasıl giriş yapabilirim
+    - online.beykoz.edu.tr nedir
+    - canlı dersler nereden izleniyor
+    - uzaktan eğitime nasıl katılırım
+    - online platforma nereden girilir
+
+
+- intent: harf_notu_iste
+  examples: |
+    - dönem sonu not ortalamama göre harf notum nedir?
+    - harf notumu öğrenmek istiyorum
+    - ortalamam 72, hangi harf notunu alırım?
+    - notum 87, bu neye denk geliyor?
+    - hangi ortalamayla AA alırım?
+    - bana harf notunu söyler misin?
+
+- intent: ortalama_ver
+  examples: |
+    - ortalamam 90
+    - notum 85
+    - 78
+    - 66
+    - ortalamam 60
+    - dönem sonu ortalamam 55
+    - 49
+    - 36
+    - 25
+
+- intent: akademik_kadro_muhendislik
+  examples: |
+    - mühendislik ve mimarlık fakültesi akademik kadrosu kimlerdir
+    - mühendislik fakültesinde hangi hocalar var
+    - mühendislik fakültesi öğretim üyeleri kimler
+    - mühendislik hocalarının isimleri nedir
+    - mühendislik fakültesi akademik personel listesi
+    - mimarlık ve mühendislik fakültesi öğretim üyeleri kim
+    - akademik kadro
+    - kadro
+    - kadro akademik
+    - akademik kadro nedir
+    - akademik kadro nerede
+
+
+- intent: staj_raporu_sor
+  examples: |
+    - mühendislik fakültesi staj raporu nasıl alınır
+    - mimarlık staj raporu nereden indirilir
+    - staj raporu formatı nedir
+    - staj raporu örneği var mı
+    - mühendislik ve mimarlık staj dosyası nereden bulunur
+
+
+- intent: fakulte_bolumleri_sor
+  examples: |
+    - mühendislik fakültesinde hangi bölümler var
+    - mimarlık fakültesinde ne var
+    - mühendislik ve mimarlık fakültesinde hangi bölümler bulunuyor
+    - mühendislik fakültesindeki lisans programları neler
+    - mühendislikte hangi bölümler mevcut
+
+
+
+- intent: ders_programi_bilgisayar
+  examples: |
+    - bilgisayar mühendisliği ders programı
+    - bilgisayar müh. derslerini nasıl öğrenebilirim
+    - bilgisayar mühendisliği hangi dersler var
+    - bilgisayar müh ders programı
+    - bilgisayar bölümü ders programı ne
+    - bilgisayarın dersleri nerede
+    - bilgisayar mühendisliği bu dönem hangi dersler var
+    - bilgisayar mühendisliği haftalık ders planı
+    - bilgisayar mühendisliği derslerini görebilir miyim
+
+- intent: ders_programi_endustri
+  examples: |
+    - endüstri mühendisliği ders programı
+    - endüstri müh. hangi dersler var
+    - endüstri mühendisliği derslerini öğrenebilir miyim
+    - endüstri müh. dersleri neler
+    - endüstri mühendisliği hangi dersleri içeriyor
+
+- intent: ders_programi_yazilim
+  examples: |
+    - yazılım mühendisliği ders programı
+    - yazılım mühendisliği hangi dersler var
+    - yazılım bölümü derslerini görebilir miyim
+    - yazılım müh. dersleri
+    - yazılım müh ders içeriği
+
+- intent: ders_programi_mimarlik
+  examples: |
+    - mimarlık ders programı
+    - mimarlıkta hangi dersler var
+    - mimarlık bölümü dersleri nedir
+    - mimarlıkta hangi dersleri alıyoruz
+    - mimarlık bölümü ders programını göster
+
+- intent: ders_programi_isletme
+  examples: |
+    - işletme mühendisliği ders programı
+    - işletme mühendisliği derslerini nereden görebilirim
+    - işletme mühendisliği (ingilizce) dersleri
+    - işletme mühendisliği bölümü hangi dersleri alıyor
+    - işletme mühendisliği haftalık programı
+    - işletme mühendisliği hangi dersleri içeriyor
+
+
+- intent: ders_programi_sor
+  examples: |
+    - ders programı lazım
+    - ders programını nereden görebilirim
+    - dersleri nereden görebilirim
+    - bu dönem hangi derslerim var
+    - ders programımı öğrenmek istiyorum
+    - bölümümün dersleri nedir
+
+- intent: akademik_takvim
+  examples: |
+    - akademik takvimi nereden görebilirim
+    - okulun akademik takvimi var mı
+    - dönem başlangıç ve bitiş tarihleri ne zaman
+    - tatil ve sınav tarihleri ne zaman
+    - güz dönemi ne zaman başlıyor
+    - akademik yıl ne zaman bitiyor
+    - takvim bilgilerine nereden ulaşabilirim
+    - akademik takvim nerde
+    - akademik takvim nedir
+
+- intent: okul_ucretleri
+  examples: |
+    - okul ücreti ne kadar
+    - yıllık eğitim ücreti nedir
+    - üniversite ücretleri hakkında bilgi verir misin
+    - kayıt ücretleri ne kadar
+    - 2024-2025 dönemi okul fiyatları
+    - bölümlere göre fiyatlar ne kadar
+
+- intent: transkript_belgesi
+  examples: |
+    - transkript belgesini nasıl alırım
+    - transkript nereden alınır
+    - not döküm belgesi nasıl çıkarılır
+    - transkript almak istiyorum
+    - ois üzerinden transkript alma işlemi nasıl olur
+    - mezuniyet transkripti nasıl alınır
+
+- intent: sinav_sonucu_sor
+  examples: |
+    - sınav sonuçlarımı nereden görebilirim
+    - ois'ten sınav notlarımı nasıl görürüm
+    - sınavdan kaç aldım nasıl öğrenirim
+    - sınav sonucu nasıl görüntülenir
+    - ois üzerinden sınav sonuçlarına nasıl ulaşılır
+    - sınav notu öğrenmek istiyorum
+
+- intent: resmi_tatil
+  examples: |
+    - Resmi tatiller ne zaman?
+    - Bu yılki bayram tatilleri hangileri?
+    - Tatil günleri hakkında bilgi verir misin?
+    - Ramazan ve Kurban Bayramı tatili ne zaman?
+    - 2025'te resmi tatil günleri neler?
+    - Hangi günler tatil olacak?
+
+- intent: derslerin_son_gunu
+  examples: |
+    - derslerin son günü ne zaman
+    - dersler hangi gün bitiyor
+    - derslerin bitiş tarihi ne zaman
+    - okul ne zaman kapanıyor
+    - güz dönemi derslerin son günü ne zaman
+    - bahar dönemi derslerin son günü ne zaman
+    - bahar dönemi dersi
+    - güz dönemi dersi
+    
+
+- intent: donem_belirt
+  examples: |
+    - güz dönemi
+    - bahar dönemi
+    - bahar
+    - güz
+
+
+
+- intent: muhendislik_projesi
+  examples: |
+    - mühendislik projesi dersi hakkında bilgi verir misin?
+    - mühendislik projesiyle ilgili detaylar neler?
+    - mühendislik projesi hangi sınıfta alınır?
+    - mühendislik projesi nedir?
+    - mühendislik projesi zorunlu mu?
+    - mühendislik projesi içeriği ne?
+    - mühendislik projesi dersinin amacı nedir?
+    - mühendislik projesiyle ilgili döküman var mı?
+    - mühendislik projesi PDF'ini nereden bulabilirim?
+    - proje dersi hakkında bilgi alabilir miyim?
+    - proje dersinin kuralları neler?
+    - mühendislik projesi ne zaman başlar?
+
+
+
+- intent: bitirme_projesi
+  examples: |
+    - mühendislik bitirme projesi hakkında bilgi verir misin?
+    - bitirme projesi nedir?
+    - mühendislikte bitirme projesi zorunlu mu?
+    - bitirme projesiyle ilgili doküman var mı?
+    - bitirme projesi PDF'ini görebilir miyim?
+    - bitirme projesi dersinde ne yapılır?
+    - mühendislik bitirme projesi nasıl olur?
+    - bitirme projesi dersi hakkında bilgi
+    - proje dersinin ikinci kısmı mı?
+    - mühendislikte son sınıf projesi hakkında bilgi
+
+
+- intent: staj_bilgi
+  examples: |
+    - staj hakkında bilgi verir misin
+    - mühendislik fakültesi staj kuralları nedir
+    - staj yaparken dikkat edilmesi gerekenler nelerdir
+    - staj esasları nedir
+    - uygulamalı eğitim staj nasıl olur
+    - staj ne zaman yapılır
+    - staj esasları dosyası var mı
+    - staj süreci nasıl işliyor
+    - mühendislik stajı nasıl yapılır
+    - stajda hangi belgeler gerekiyor
+    - intibak staj düzenlemesi nedir
+    - intibak staj düzenlemesi hakkında bilgi
+    - mühendislik staj düzenlemesi
+    - stajla ilgili iki farklı pdf var mı
+    - staj kuralları pdf
+    - staj esasları ve intibak düzenlemesi
+    - mühendislik stajı hakkında detaylı bilgi
+    - staj ile ilgili rehber var mı

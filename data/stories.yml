@@ -1,0 +1,80 @@
+version: "3.1"
+
+stories:
+
+  - story: Selamlaşma ve hal hatır
+    steps:
+      - intent: selamlama
+      - action: utter_selamlama
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+      - intent: iyiyim_cevap
+      - action: utter_iyiyim_cevap
+
+  - story: Teşekkür edip ayrılma
+    steps:
+      - intent: teşekkür
+      - action: utter_teşekkür
+      - intent: veda
+      - action: utter_veda
+
+  - story: Hal hatır sorusu tekrarlandığında da çalışsın
+    steps:
+      - intent: selamlama
+      - action: utter_selamlama
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+      - intent: iyiyim_cevap
+      - action: utter_iyiyim_cevap
+
+  - story: Direkt hal sorma
+    steps:
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+      - intent: iyiyim_cevap
+      - action: utter_iyiyim_cevap
+
+  - story: Ne yapıyorsun ile başlayarak sohbet
+    steps:
+      - intent: ne_yapiyorsun
+      - action: utter_ne_yapiyorsun
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+
+  - story: Kısa selamlaşma ve veda
+    steps:
+      - intent: selamlama
+      - action: utter_selamlama
+      - intent: veda
+      - action: utter_veda
+
+  - story: Teşekkür sonrası hal sorulması
+    steps:
+      - intent: teşekkür
+      - action: utter_teşekkür
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+
+  - story: Tekrar nasılsın sorusu
+    steps:
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+
+  - story: İyiyim cevabından sonra tekrar nasılsın
+    steps:
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+      - intent: iyiyim_cevap
+      - action: utter_iyiyim_cevap
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+
+
+  - story: Tek başına hal sorma
+    steps:
+      - intent: hal_sorma
+      - action: utter_hal_sorma

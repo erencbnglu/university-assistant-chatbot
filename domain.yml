@@ -1,0 +1,407 @@
+version: "3.1"
+
+entities:
+  - ortalama
+
+slots:
+  ortalama:
+    type: float
+    influence_conversation: false
+    mappings:
+      - type: from_text
+
+  donem:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+    
+
+intents:
+  - fallback
+  - etkinlik_tarihi_sor
+  - selamlama
+  - hal_sorma
+  - iyiyim_cevap
+  - teşekkür
+  - veda
+  - yerleskeler
+  - danisman_hoca
+  - ders_kaydi_nasil_yapilir
+  - online_ders_giris
+  - harf_notu_iste
+  - ortalama_ver
+  - akademik_kadro_muhendislik
+  - staj_raporu_sor
+  - fakulte_bolumleri_sor
+  - ders_programi_bilgisayar
+  - ders_programi_endustri
+  - ders_programi_yazilim
+  - ders_programi_mimarlik
+  - ders_programi_isletme
+  - ders_programi_sor
+  - akademik_takvim
+  - okul_ucretleri
+  - derslerin_son_gunu
+  - kabul
+  - ne_yapiyorsun
+  - transkript_belgesi
+  - sinav_sonucu_sor
+  - resmi_tatil
+  - donem_belirt
+  - muhendislik_projesi
+  - bitirme_projesi
+  - staj_bilgi
+  - okul_iletisim
+  - erasmus_bilgi
+ 
+
+actions:
+  - action_etkinlik_tarihi
+  - action_yerleskeler
+  - hoca_ile_iletisim
+  - action_harf_notu_hesapla
+  - action_derslerin_son_gunu
+  - action_fallback
+
+
+responses:
+
+  utter_default:
+    - text: "Bu konuda net bir bilgim yok. Daha fazla bilgi için https://www.beykoz.edu.tr adresini ziyaret edebilirsiniz."
+  
+  utter_selamlama:
+    - text: "Merhaba! Ben Beykoz Üniversitesi Asistan Botuyum. Size nasıl yardımcı olabilirim?"
+    - text: "Selam! Yardımcı olabileceğim bir konu var mı?"
+    - text: "Hoş geldiniz! Nasıl yardımcı olabilirim?"
+    - text: "Merhaba! Bir sorunuz mu var? Size yardımcı olmak için buradayım."
+    - text: "Günaydın / iyi akşamlar! Ne hakkında konuşmak istersiniz?"
+
+  utter_kabul:
+    - text: "Tabii, sana nasıl yardımcı olabilirim? İstediğin konuyu yazabilirsin."
+    - text: "Elbette! Hangi konuda bilgi almak istersin?"
+    - text: "Yardımcı olmaktan memnuniyet duyarım. Merak ettiğin bir konu var mı?"
+    
+  utter_hal_sorma:
+    - text: "İyiyim, teşekkür ederim. Siz nasılsınız?"
+    - text: "Gayet iyi gidiyor, umarım sizin de öyledir!"
+    - text: "Her şey yolunda, sizde neler var ne yok?"
+    - text: "Teşekkürler, siz nasılsınız bugün?"
+    - text: "Ben iyiyim! Umarım siz de güzel bir gün geçiriyorsunuzdur."
+    - text: "İyiyim, sen nasılsın? Yardımcı olabileceğim bir konu var mı?"
+    - text: "Teşekkürler, her şey yolunda. Seninle nasıl ilgilenebilirim?"
+    - text: "Güzel gidiyor, seni sormalı 🙂"
+
+  utter_iyiyim_cevap:
+    - text: "Harika! Yardımcı olabileceğim bir konu var mı?"
+    - text: "Süper! Şimdi size nasıl yardımcı olabilirim?"
+    - text: "İyi olmanıza sevindim 😊 Ne hakkında konuşmak istersiniz?"
+    - text: "Bunu duymak güzel! Bot olarak her zaman hazırım."
+    - text: "Sizin gibi enerjik birini duymak moral verdi, şimdi sıradaki sorunuz ne?"
+
+  utter_ne_yapiyorsun:
+    - text: "Sana yardımcı olmak için buradayım! Bir şey sormak ister misin?"
+    - text: "Şu anda sadece sana odaklıyım 😊 Sormak istediğin bir şey var mı?"
+    - text: "Güncel veriyle seni desteklemekle meşgulüm. Hadi başlayalım!"
+
+  utter_teşekkür:
+    - text: "Rica ederim, her zaman buradayım!"
+    - text: "Ne demek, memnuniyetle yardımcı oldum!"
+    - text: "Her zaman yardımcı olmaktan mutluluk duyarım 😊"
+    - text: "Sevinmenize sevindim!"
+    - text: "Her zaman ulaşabilirsiniz."
+
+  utter_veda:
+    - text: "Görüşmek üzere! İyi günler dilerim 😊"
+    - text: "Kendinize iyi bak! Hoşça kalın."
+    - text: "Umarım tekrar görüşürüz!"
+    - text: "Hoşça kalın ve başarılar dilerim!"
+    - text: "Güzel günler sizinle olsun, hoşça kalın!"
+
+
+
+  utter_yerleskeler:
+    - text: |
+        Üniversitemizde aşağıdaki yerleşkeler bulunmaktadır:
+
+        📍 **Rektörlük Yerleşkesi**  
+        [📌 Konum için tıklayın](https://maps.app.goo.gl/DusWiQSuSFc66Xp96)
+
+        📍 **Kavacık Yerleşkesi**  
+        [📌 Konum için tıklayın](https://maps.app.goo.gl/X1Pef2GT8GeRQbaFA)
+
+        📍 **Lisans Yerleşkesi**  
+        [📌 Konum için tıklayın](https://maps.app.goo.gl/EwUAn8AmH3zhxUqB7)
+
+        📍 **Hazırlık Yerleşkesi**  
+        [📌 Konum için tıklayın](https://maps.app.goo.gl/41oghWKSTgUDVDfM8)
+
+        📍 **Mehmet Şevket Paşa Yerleşkesi**  
+        Konum bilgisi bulunmamaktadır.
+
+
+  utter_hoca_ile_iletisim:
+    - custom:
+        text: |
+          🧑‍🏫 Hocalarınızla iletişim kurmak için OİS sistemini kullanabilirsiniz.
+
+          📌 [OİS Sistemine Gitmek İçin Tıklayın](https://ois.beykoz.edu.tr/)
+
+          👉 Giriş yaptıktan sonra menüden **Mesaj Kutusu** sekmesine tıklayın.  
+          Burada **Mesaj Yaz** butonuna basarak istediğiniz hocaya mesaj gönderebilirsiniz.
+
+          💬 Aşağıdaki görselde bu alanı görebilirsiniz:
+        image: "http://127.0.0.1:5500/static/1.png"
+
+
+  utter_danisman_hoca:
+    - custom:
+        text: |
+          🧑‍🏫 Danışman hocalarınıza ait bilgileri ve danışmanlık saatlerini OİS sistemine giriş yaparak görebilirsiniz.
+
+          📌 [OİS Sistemine Gitmek İçin Tıklayın](https://ois.beykoz.edu.tr/)
+
+          👉 OİS’e giriş yaptıktan sonra üst menüdeki **Danışmanlık Saatleri** başlığından danışman hocanızın ismini ve hangi gün/saatlerde danışmanlık verdiğini inceleyebilirsiniz.
+
+          💬 Aşağıdaki görselde bu alana örnek bir görüntü verilmiştir:
+        image: "http://127.0.0.1:5500/static/2.png"
+
+
+  utter_ders_kaydi_nasil_yapilir:
+    - custom:
+        text: |
+          
+          📚 Ders kaydı ve alınabilecek dersler hakkında bilgi almak için OİS sistemini kullanabilirsiniz.
+
+          🔗 [OİS Sistemine Giriş Yapmak İçin Tıklayın](https://ois.beykoz.edu.tr/)
+
+          🟢 OİS’e giriş yaptıktan sonra, sol menüde yer alan **yeşil kitap simgesine** tıklayarak "Ders İşlemleri" menüsünü açabilirsiniz.
+
+          📋 Burada **Slotlar** sekmesine girerek dönemlik olarak açılan dersleri ve hangi dönemlerde alınabileceğini görebilirsiniz.
+
+          ✅ Slotların hemen altında yer alan **Ders Seçme** sekmesi, ders kayıt dönemlerinde aktif olur ve buradan derslerinizi seçebilirsiniz.
+
+          📅 Ders seçme tarihlerine **Akademik Takvim** sayfasından ulaşabilirsiniz:  
+          🔗 [Akademik Takvim](https://www.beykoz.edu.tr/icerik/107-akademik-takvim)
+
+          💬 Aşağıdaki görselde bu menünün bir örneği verilmiştir:
+        image: "http://127.0.0.1:5500/static/3.png"
+
+  utter_online_ders_giris:
+    - custom:
+        text: |
+          💻 Online derslere katılmak için aşağıdaki adrese giriş yapmalısınız:
+
+          🔗 [Online Eğitim Platformu (Moodle)](https://online.beykoz.edu.tr/login/index.php)
+
+          ✅ Giriş yaptıktan sonra, **aktif olduğunuz derslerin listesi** karşınıza çıkar.
+
+          📌 Her dersin altında ilgili **Zoom bağlantısı** yer almaktadır. Canlı derse katılmak için bu bağlantıyı kullanabilirsiniz.
+
+          ❗ Dikkat: Ders saati geldiğinde bağlantı aktif olur, öncesinde görüntülenmeyebilir.
+
+
+  utter_iste_ortalama:
+    - text: "📊 Tabii ki! Harf notunu söyleyebilmem için dönem sonu not ortalamanı yazar mısın?"
+
+
+  utter_akademik_kadro_muhendislik:
+    - text: |
+        👨‍🏫 Mühendislik ve Mimarlık Fakültesi Akademik Kadrosu:
+
+        - Prof. Dr. Selahattin KURU – [Özgeçmiş](https://www.beykoz.edu.tr/personel/138.pdf) 
+
+        - Prof. Dr. Abdurazzag Alı A ABURAS – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/874.pdf) 
+
+        - Prof. Dr. Ercan SOLAK – [Özgeçmiş](https://www.beykoz.edu.tr/personel/696.pdf)
+
+        - Prof. Dr. Erhan BÜTÜN – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/591.pdf)
+
+        - Prof. Dr. Tansel KORKMAZ – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/889.pdf)
+
+        - Doç. Dr. Nevzat Evrim ÖNAL – [Özgeçmiş](https://www.beykoz.edu.tr/personel/38.pdf)
+
+        - Dr. Öğr. Üyesi Meltem KAYHAN – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/706.pdf)
+
+        - Dr. Öğr. Üyesi İlhan GARİP – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/943.pdf)
+
+        - Dr. Öğr. Üyesi Özlem GEYLANİ – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/953.pdf)
+
+        - Dr. Öğr. Üyesi Engin SANSARCI – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/880.pdf)
+
+        - Dr. Öğr. Üyesi Özlem Feyza ERKAN – [Özgeçmiş](https://www.beykoz.edu.tr/personel/142.pdf)
+
+        - Dr. Öğr. Üyesi Gizem TEMELCAN ERGENECOŞAR – [Özgeçmiş](https://www.beykoz.edu.tr/personel/371.pdf)
+
+        - Dr. Öğr. Üyesi İnal Begüm TURNA DEMİREL – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/693.pdf)
+
+        - Dr. Öğr. Üyesi Dürdane YILMAZ – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/885.pdf)
+
+        - Araş. Gör. Burcu KISMET – [Özgeçmiş](https://www.beykoz.edu.tr/personel/417.pdf)
+
+        - Araş. Gör. Elif Bilge ŞAHİN – [Özgeçmiş](https://www.beykoz.edu.tr/personel/599.pdf)
+
+        - Araş. Gör. Ahmet AY – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/887.pdf)
+
+        - Araş. Gör. Ümran AYDIN – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/826.pdf)
+
+        - Araş. Gör. Alp Eren KIYAK – [Özgeçmiş](https://www.beykoz.edu.tr/uploads/staffs/1012.pdf)
+
+
+
+  utter_staj_raporu:
+    - text: |
+        📄 Mühendislik ve Mimarlık Fakültesi staj raporu formatına aşağıdaki bağlantıdan ulaşabilirsin:  
+        🔗 [Staj Raporu Formatı (PDF)](https://www.beykoz.edu.tr/content/editor/618a893bad3e5_muhendislik-ve-mimarlik-fakulesi-staj-raporu-formati.pdf)
+
+
+  utter_fakulte_bolumleri:
+    - custom:
+        text: |
+          🏛️ **Mühendislik ve Mimarlık Fakültesinde yer alan bölümler:**
+
+          🔹 **Bilgisayar Mühendisliği (İngilizce)**  
+          👉 [Bölüm hakkında detaylı bilgi için tıklayın](https://www.beykoz.edu.tr/icerik/812-bilgisayar-muhendisligi)
+
+          🔹 **Endüstri Mühendisliği (İngilizce)**  
+          👉 [Bölüm hakkında detaylı bilgi için tıklayın](https://www.beykoz.edu.tr/icerik/3414-endustri-muhendisligi-ingilizce)
+
+          🔹 **Yazılım Mühendisliği (Türkçe)**  
+          👉 [Bölüm hakkında detaylı bilgi için tıklayın](https://www.beykoz.edu.tr/icerik/1578-yazilim-muhendisligi)
+
+          🔹 **Mimarlık (Türkçe)**  
+          👉 [Bölüm hakkında detaylı bilgi için tıklayın](https://www.beykoz.edu.tr/icerik/814-mimarlik)
+
+          🔹 **İşletme Mühendisliği (İngilizce)**  
+          👉 [Bölüm hakkında detaylı bilgi için tıklayın](https://www.beykoz.edu.tr/icerik/811-isletme-muhendisligi)
+
+
+  utter_ders_programi_bilgisayar:
+    - text: |
+        📘 Bilgisayar Mühendisliği bölümü ders programı için aşağıdaki bağlantıya göz atabilirsin:
+        👉 [Ders Programı Linki](https://akts.beykoz.edu.tr/bilgipaketi/eobsakts/ogrenimprogrami/program_kodu/0601001/menu_id/p_27/tip/L/ln/tr?submenuheader=2)
+
+  utter_ders_programi_endustri:
+    - text: |
+        📘 Endüstri Mühendisliği bölümü ders programı için aşağıdaki bağlantıya göz atabilirsin:
+        👉 [Ders Programı Linki](https://akts.beykoz.edu.tr/bilgipaketi/eobsakts/ogrenimprogrami/program_kodu/0605001/menu_id/p_27/tip/L/ln/tr/submenuheader/2)
+
+  utter_ders_programi_yazilim:
+    - text: |
+        📘 Yazılım Mühendisliği bölümü ders programı için aşağıdaki bağlantıya göz atabilirsin:
+        👉 [Ders Programı Linki](https://akts.beykoz.edu.tr/bilgipaketi/eobsakts/ogrenimprogrami/program_kodu/0604001/menu_id/p_27/tip/L/ln/tr?submenuheader=2)
+
+  utter_ders_programi_mimarlik:
+    - text: |
+        📘 Mimarlık bölümü ders programı için aşağıdaki bağlantıya göz atabilirsin:
+        👉 [Ders Programı Linki](https://akts.beykoz.edu.tr/bilgipaketi/eobsakts/ogrenimprogrami/program_kodu/0603001/menu_id/p_27/tip/L/ln/tr?submenuheader=2)
+  
+  utter_ders_programi_isletme:
+    - text: |
+        📘 İşletme Mühendisliği (İngilizce) bölümü ders programı için aşağıdaki bağlantıya göz atabilirsin:
+        👉 [Ders Programı Linki](https://akts.beykoz.edu.tr/bilgipaketi/eobsakts/ogrenimprogrami/program_kodu/0602001/menu_id/p_27/tip/L/ln/tr?submenuheader=2)
+
+  utter_ders_programi_sor:
+    - text: |
+        📘 Hangi bölümün ders programını öğrenmek istiyorsun?  
+
+  utter_akademik_takvim:
+    - text: |
+        📅 Akademik takvim bilgilerine aşağıdaki bağlantıdan ulaşabilirsin:
+        👉 [Akademik Takvim](https://www.beykoz.edu.tr/icerik/107-akademik-takvim)
+
+  utter_okul_ucretleri:
+    - text: |
+        💰 2024-2025 eğitim yılı ücret bilgileri için aşağıdaki bağlantıya göz atabilirsin:
+        👉 [Ücret Tablosu PDF](https://www.beykoz.edu.tr/uploads/2024/07/no3yuqdfnbu0x-beykoz_universitesi_2024-2025_puan_ve_kontenjan_fiyat_tablosu_a4_con.pdf)
+
+
+  utter_transkript_belgesi:
+    - custom:
+        text: |
+          📄 Transkript belgeni almak için OİS sistemini kullanabilirsin.
+
+          📌 [OİS Sistemine Gitmek İçin Tıkla](https://ois.beykoz.edu.tr/)
+
+          👉 Giriş yaptıktan sonra sol menüden **mor simgeli "Belgeler" sekmesine** tıkla.  
+          Ardından **Transkript** seçeneğine girerek belgeni oluşturabilirsin.
+
+          💡 Aşağıda örnek ekran görüntüsünü görebilirsin:
+        image: "static/4.png"
+
+
+  utter_sinav_sonucu_sor:
+    - custom:
+        text: |
+          📊 Sınav sonuçlarını görüntülemek için OİS sistemine giriş yapmalısın.
+
+          📌 [OİS Sistemine Gitmek İçin Tıkla](https://ois.beykoz.edu.tr/)
+
+          👉 Sol menüdeki **mor simgeli "Belgeler" sekmesine** tıkladıktan sonra  
+          en altta bulunan **"Sınav Sonuçları"** seçeneğine tıklayarak sınav notlarını görüntüleyebilirsin.
+
+          💡 Aşağıda örnek ekranı görebilirsin:
+        image: "static/5.png"
+
+
+  utter_resmi_tatil:
+    - text: |
+        📅 2025 Yılı Resmi Tatil Günleri:
+        ------------------------------------------------------------------
+        🟢 **Yılbaşı (Tatil)** – 1 Ocak 2025 Çarşamba
+        ------------------------------------------------------------------
+        🟢 **Ramazan Bayramı (Tatil)** – 29 Mart Cumartesi (yarım gün) – 1 Nisan Salı
+        ------------------------------------------------------------------
+        🟢 **23 Nisan Ulusal Egemenlik ve Çocuk Bayramı** – 23 Nisan 2025 Çarşamba  
+        ------------------------------------------------------------------
+        🟢 **1 Mayıs Emek ve Dayanışma Günü** – 1 Mayıs 2025 Perşembe  
+        ------------------------------------------------------------------
+        🟢 **19 Mayıs Atatürk’ü Anma, Gençlik ve Spor Bayramı** – 19 Mayıs 2025 Pazartesi  
+        ------------------------------------------------------------------
+        🟢 **Kurban Bayramı (Tatil)** – 5 Haziran Perşembe (yarım gün) – 9 Haziran Pazartesi  
+        ------------------------------------------------------------------
+        🟢 **15 Temmuz Demokrasi ve Milli Birlik Günü** – 15 Temmuz 2025 Salı  
+        ------------------------------------------------------------------
+        🟢 **30 Ağustos Zafer Bayramı** – 30 Ağustos 2025 Cumartesi  
+        ------------------------------------------------------------------
+        🟢 **Cumhuriyet Bayramı (Tatil)** – 28 Ekim Salı (yarım gün) – 29 Ekim 2025 Çarşamba
+
+
+  utter_donem_sor:
+    - text: "❗ Lütfen güz veya bahar dönemi belirterek sorun."
+
+  utter_ders_sonu_guz:
+    - text: "📚 Güz dönemi için derslerin son günü: **8 Ocak 2025 Çarşamba**."
+
+  utter_ders_sonu_bahar:
+    - text: "📚 Bahar dönemi için derslerin son günü: **28 Mayıs 2025 Çarşamba**."
+
+
+  utter_muhendislik_projesi:
+    - text: "📄 Mühendislik Projesi dersleriyle ilgili tüm bilgilere aşağıdaki bağlantıdan ulaşabilirsin:\n👉 [PDF'yi Görüntüle](https://www.beykoz.edu.tr/content/editor/61dd783fa3daa_muhendislik-projesi-dersleri.pdf)"
+
+  utter_bitirme_projesi:
+    - text: "📄 Mühendislik Bitirme Projesi ile ilgili detaylı bilgiye aşağıdaki bağlantıdan ulaşabilirsin:\n👉 [PDF'yi Görüntüle](https://www.beykoz.edu.tr/content/editor/61dd784c03492_muhendislik-bitirme-projesi.pdf)"
+
+
+  utter_staj_bilgi:
+    - text: |
+        📄 Mühendislik ve Mimarlık Fakültesi için stajla ilgili belgeler:
+        🔹 **Uygulamalı Eğitim (Staj) Uygulama Esasları:**  
+        👉 [PDF'yi Görüntüle](https://www.beykoz.edu.tr/content/editor/61dd78f449534_muhendislik-ve-mimarlik-fakultesi-uygulamali-egitim-staj-uygulama-esaslari.pdf)
+        🔹 **Uygulamalı Eğitim (Staj) İntibak Düzenlemesi:**  
+        👉 [PDF'yi Görüntüle](https://www.beykoz.edu.tr/content/editor/61dd78fe873fe_muhendislik-ve-mimarlik-fakultesi-uygulamali-egitim-staj-uygulama-esas.pdf)
+
+
+
+  
+  utter_okul_iletisim:
+    - text: "Beykoz Üniversitesi iletişim bilgilerine [buradan](https://www.beykoz.edu.tr/icerik/46-iletisim) ulaşabilirsiniz."
+
+
+  utter_erasmus_link:
+    - text: "Erasmus başvuru süreçlerine [buradan](https://www.beykoz.edu.tr/icerik/4821-erasmus-basvuru-surecleri) ulaşabilirsiniz."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

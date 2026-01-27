@@ -1,0 +1,193 @@
+version: "3.1"
+
+rules:
+  - rule: Etkinlik tarihi sorulduğunda
+    steps:
+      - intent: etkinlik_tarihi_sor
+      - action: action_etkinlik_tarihi
+
+  - rule: Yerleşkeler sorulduğunda
+    steps:
+      - intent: yerleskeler
+      - action: utter_yerleskeler
+
+  - rule: Selamlaşma yanıtı ver
+    steps:
+      - intent: selamlama
+      - action: utter_selamlama
+
+  - rule: Kullanıcı ne yapıyorsun derse
+    steps:
+      - intent: ne_yapiyorsun
+      - action: utter_ne_yapiyorsun
+  
+  - rule: Hocalarla iletişim sorusu geldiğinde
+    steps:
+      - intent: hoca_ile_iletisim
+      - action: utter_hoca_ile_iletisim
+
+
+  - rule: Danışman hoca bilgisi istendiğinde
+    steps:
+      - intent: danisman_hoca
+      - action: utter_danisman_hoca
+
+
+  - rule: Ders kaydı nasıl yapılır sorulduğunda
+    steps:
+      - intent: ders_kaydi_nasil_yapilir
+      - action: utter_ders_kaydi_nasil_yapilir
+
+  
+  - rule: Online ders giriş sorusu
+    steps:
+      - intent: online_ders_giris
+      - action: utter_online_ders_giris
+
+
+  - rule: Harf notu isteme
+    steps:
+      - intent: harf_notu_iste
+      - action: utter_iste_ortalama
+
+  - rule: Ortalama verildiğinde harf notu hesapla
+    steps:
+      - intent: ortalama_ver
+      - action: action_harf_notu_hesapla
+
+
+  - rule: Mühendislik fakültesi akademik kadrosu sorulduğunda
+    steps:
+      - intent: akademik_kadro_muhendislik
+      - action: utter_akademik_kadro_muhendislik
+
+
+  - rule: Staj raporu sorulduğunda
+    steps:
+      - intent: staj_raporu_sor
+      - action: utter_staj_raporu
+
+  - rule: Mühendislik Fakültesi bölümleri sorulursa
+    steps:
+      - intent: fakulte_bolumleri_sor
+      - action: utter_fakulte_bolumleri
+
+
+  - rule: Bilgisayar mühendisliği ders programı sorulduğunda
+    steps:
+      - intent: ders_programi_bilgisayar
+      - action: utter_ders_programi_bilgisayar
+
+  - rule: Endüstri mühendisliği ders programı sorulursa
+    steps:
+      - intent: ders_programi_endustri
+      - action: utter_ders_programi_endustri
+
+  - rule: Yazılım mühendisliği ders programı sorulursa  
+    steps:
+      - intent: ders_programi_yazilim
+      - action: utter_ders_programi_yazilim
+
+  - rule: Mimarlık ders programı sorulursa
+    steps:
+      - intent: ders_programi_mimarlik
+      - action: utter_ders_programi_mimarlik
+
+  - rule: İşletme mühendisliği (İngilizce) ders programı sorulursa
+    steps:
+      - intent: ders_programi_isletme
+      - action: utter_ders_programi_isletme
+
+  - rule: Genel ders programı sorusu
+    steps:
+      - intent: ders_programi_sor
+      - action: utter_ders_programi_sor
+
+  - rule: Akademik takvim sorusu
+    steps:
+      - intent: akademik_takvim
+      - action: utter_akademik_takvim
+
+  - rule: Okul ücretleri sorulduğunda
+    steps:
+      - intent: okul_ucretleri
+      - action: utter_okul_ucretleri
+
+
+  - rule: Transkript belgesi hakkında bilgi ver
+    steps:
+      - intent: transkript_belgesi
+      - action: utter_transkript_belgesi
+
+  - rule: Sınav sonuçları hakkında bilgi ver
+    steps:
+      - intent: sinav_sonucu_sor
+      - action: utter_sinav_sonucu_sor
+
+
+  - rule: Kullanıcı yardım kabul ettiğinde
+    steps:
+      - intent: kabul
+      - action: utter_kabul
+
+  - rule: Resmi tatiller hakkında bilgi ver
+    steps:
+      - intent: resmi_tatil
+      - action: utter_resmi_tatil
+
+
+  - rule: Derslerin son günü sorulursa cevap verilsin
+    steps:
+      - intent: derslerin_son_gunu
+      - action: action_derslerin_son_gunu
+
+
+  - rule: Mühendislik projesi sorulursa PDF gönderilsin
+    steps:
+      - intent: muhendislik_projesi
+      - action: utter_muhendislik_projesi
+
+  - rule: Bitirme projesi sorulursa PDF gönderilsin
+    steps:
+      - intent: bitirme_projesi
+      - action: utter_bitirme_projesi
+
+  - rule: Staj sorulursa PDF linkleri gösterilsin
+    steps:
+      - intent: staj_bilgi
+      - action: utter_staj_bilgi
+
+  - rule: Teşekkür edince cevap ver
+    steps:
+      - intent: teşekkür
+      - action: utter_teşekkür
+
+  - rule: Kullanıcı veda ederse bot da veda etsin
+    steps:
+      - intent: veda
+      - action: utter_veda
+
+  - rule: Selamlaşmadan sonra hal hatır sorma
+    steps:
+      - intent: hal_sorma
+      - action: utter_hal_sorma
+
+  - rule: Fallback cevabı
+    steps:
+      - intent: fallback
+      - action: action_fallback
+
+  - rule: Kullanıcı iyiyim cevabı verdiğinde
+    steps:
+      - intent: iyiyim_cevap
+      - action: utter_iyiyim_cevap
+
+  - rule: Okul iletişim bilgisi ver
+    steps:
+      - intent: okul_iletisim
+      - action: utter_okul_iletisim
+
+  - rule: Erasmus bilgisi isteği
+    steps:
+      - intent: erasmus_bilgi
+      - action: utter_erasmus_link
