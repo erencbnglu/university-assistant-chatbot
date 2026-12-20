@@ -9,13 +9,13 @@ const scrollToBottom = () => {
   chatBody.scrollTop = chatBody.scrollHeight;
 };
 
-// Markdown linklerini <a> etiketine dönüştür
+// Markdown bağlantılarını ve kalın yazıları HTML'e dönüştür
 const parseMarkdownLinks = (text) => {
   const markdownLinkRegex = /\[([^\]]+)]\((https?:\/\/[^\s)]+)\)/g;
   return text.replace(
     markdownLinkRegex,
     '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
-  );
+  ).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
 };
 
 // Rasa sunucusuna istek gönder
@@ -55,16 +55,7 @@ const createMessageElement = (text, sender = "bot") => {
   }
 
   if (sender === "bot") {
-    const avatar = document.createElement("svg");
-    avatar.classList.add("bot-avatar");
-    avatar.setAttribute("xmlns", "http://www.w3.org/2000/svg");
-    avatar.setAttribute("viewBox", "0 0 1024 1024");
-    avatar.setAttribute("width", "35");
-    avatar.setAttribute("height", "35");
-    avatar.innerHTML = `<path d="M738.3 287.6H285.7c-59 0-106.8 47.8-106.8 106.8v303.1c0 59 
-    47.8 106.8 106.8 106.8h81.5v111.1c0 .7.8 1.1 
-    1.4.7l166.9-110.6 41.8-.8h117.4l43.6-.4c59 
-    0 106.8-47.8 106.8-106.8V394.5c0-59-47.8-106.9-106.8-106.9z"/>`;
+    const avatar = document.querySelector(".bot-avatar").cloneNode(true);
     div.appendChild(avatar);
   }
 
@@ -95,7 +86,15 @@ const handleOutgoingMessage = async (e) => {
   const responses = await sendMessageToRasa(message);
   thinkingDiv.remove();
 
-  responses.forEach((r) => {
+  // Rasa uzun yanıtları paragraflara böler; ardışık metinler tek mesajda birleştirilir
+  const merged = responses.reduce((list, r) => {
+    const last = list[list.length - 1];
+    if (r.text && !r.image && last && last.text && !last.image) last.text += "\n\n" + r.text;
+    else list.push({ ...r });
+    return list;
+  }, []);
+
+  merged.forEach((r) => {
     // 1. Cevap metni
     let responseText = r.text || (r.custom && r.custom.text);
     if (!responseText) responseText = "❓ Bot bu mesajı anlayamadı.";
