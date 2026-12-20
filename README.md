@@ -1,6 +1,6 @@
 # Üniversite Asistanı
 
-Beykoz Üniversitesi öğrencileri için geliştirdiğim Türkçe sohbet asistanı. Staj, akademik kadro, yerleşke, akademik takvim ve öğrenci işleriyle ilgili soruları doğal dilde yanıtlar. Bitirme projem olarak geliştirdim.
+Beykoz Üniversitesi için geliştirdiğim Türkçe, yapay zekâ destekli sohbet asistanı. Staj, akademik kadro, yerleşke, akademik takvim ve öğrenci işleriyle ilgili soruları doğal dilde yanıtlar.
 
 <p><picture>
   <source media="(max-width: 600px)" srcset="gorsel/chatbot-tel.png">
@@ -9,25 +9,25 @@ Beykoz Üniversitesi öğrencileri için geliştirdiğim Türkçe sohbet asistan
 
 <sub>Görseldeki sohbetler, çalışan asistanın gerçek yanıtlarıdır.</sub>
 
-## Nasıl Çalışır
+## Mimari
 
-### Doğal dil anlama
+### Doğal Dil Anlama (NLU)
 
-Rasa'nın DIET modeli, Türkçe mesajları 36 niyet arasında sınıflandırır. Karakter düzeyindeki özellikler, Türkçenin ek yapısına ve yazım farklılıklarına karşı dayanıklılığı artırır.
+Rasa'nın DIET modeli, Türkçe mesajları 36 niyet arasında sınıflandırır. Karakter düzeyindeki özellikler, Türkçenin ek yapısına ve yazım farklılıklarına karşı dayanıklılık sağlar.
 
-### Diyalog yönetimi
+### Diyalog Yönetimi
 
-Kural tabanlı ve öğrenen politikalar birlikte çalışır. Belirli akışlar kurallarla yürür, konuşmanın bağlamı TED modeliyle değerlendirilir.
+Kural tabanlı ve öğrenen politikalar birlikte çalışır. Belirli akışlar kurallarla yürür; konuşmanın bağlamı TED modeliyle değerlendirilir.
 
-### Dinamik yanıtlar
+### Dinamik Yanıtlar
 
 Akademik takvim soruları, Python ile yazılmış özel aksiyonlar üzerinden SQLite veritabanından yanıtlanır. Web arayüzü asistana REST API ile bağlanır.
 
-### Güven eşiği
+### Güven Eşiği
 
-Asistan, emin olmadığı sorularda tahmin üretmez; kullanıcıyı üniversitenin resmi kaynağına yönlendirir.
+Asistan emin olmadığı sorularda tahmin üretmez; kullanıcıyı üniversitenin resmi kaynağına yönlendirir.
 
-## Kurulum
+## Kurulum ve Çalıştırma
 
 ```bash
 pip install -r requirements.txt
@@ -44,6 +44,6 @@ rasa run --enable-api --cors "*"
 
 Ardından `index.html` tarayıcıda açılır.
 
-## Teknolojiler
+## Teknoloji Yığını
 
 `Python` `Rasa` `SQLite` `JavaScript` `HTML` `CSS`
